@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+  body { margin: 0; background: #0E1533; }
+  a { color: #E9B44C; text-decoration: none; }
+  a:hover { color: #F6EBD6; }
+</style>
+</helmet>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <mask id="lBite" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect x="0" y="0" width="100" height="100" fill="black"></rect>
+      <circle cx="50" cy="52" r="40" fill="white"></circle>
+      <circle cx="93" cy="22" r="31" fill="black"></circle>
+    </mask>
+  </defs>
+</svg>
+
+<div style="background:#0E1533;color:#F6EBD6;font-family:Karla,system-ui,sans-serif;overflow-x:hidden">
+
+  <div style="display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 48px;border-bottom:1px solid rgba(246,235,214,.1);position:sticky;top:0;background:rgba(14,21,51,.92);backdrop-filter:blur(10px);z-index:20">
+    <div style="display:flex;align-items:center;gap:12px">
+      <svg viewBox="0 0 100 100" style="width:40px;height:40px">
+        <g mask="url(#lBite)">
+          <circle cx="50" cy="52" r="40" fill="#E9B44C"></circle>
+          <circle cx="34" cy="40" r="5.4" fill="#4A2B1B"></circle>
+          <circle cx="29" cy="65" r="4.2" fill="#4A2B1B"></circle>
+          <circle cx="48" cy="74" r="5" fill="#4A2B1B"></circle>
+        </g>
+      </svg>
+      <div style="display:flex;flex-direction:column">
+        <div style="font-family:Fredoka;font-weight:600;font-size:21px;line-height:1;color:#F6EBD6">Moonie's</div>
+        <div style="font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#E9B44C">Cookies NY · Funes</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:30px;font-size:14px">
+      <a href="#como" style="color:#C9CFE4">Cómo funciona</a>
+      <a href="#cajas" style="color:#C9CFE4">Cajas y precios</a>
+      <a href="#luna" style="color:#C9CFE4">Luna del mes</a>
+      <a href="#pedir" style="background:#E9B44C;color:#0E1533;font-weight:700;padding:11px 20px;border-radius:999px">Pedir por WhatsApp</a>
+    </div>
+  </div>
+
+  <div style="position:relative;padding:96px 48px 104px;display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:64px;align-items:center">
+    <div style="position:absolute;inset:0;background:radial-gradient(900px 460px at 78% 22%, rgba(28,46,110,.75), transparent 70%);pointer-events:none"></div>
+    <div style="position:relative;display:flex;flex-direction:column;gap:28px;max-width:620px">
+      <div style="align-self:flex-start;display:flex;align-items:center;gap:9px;border:1px solid rgba(233,180,76,.45);border-radius:999px;padding:8px 16px;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#E9B44C">
+        <span style="width:7px;height:7px;border-radius:50%;background:#E9B44C;display:inline-block"></span>
+        <span>{{ ventana }}</span>
+      </div>
+      <h1 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(44px,6vw,82px);line-height:.98;letter-spacing:-.015em;color:#F6EBD6;text-wrap:balance">Horneadas de noche.<br /><span style="color:#E9B44C">Te llegan tibias.</span></h1>
+      <p style="margin:0;font-size:19px;line-height:1.6;color:#C9CFE4;max-width:500px;text-wrap:pretty">Cookies estilo Nueva York, tamaño XL, con chocolate picado a cuchillo. Salen del horno a las nueve. A las nueve y media están en tu casa, con el chocolate todavía blando.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center">
+        <a href="#pedir" style="background:#E9B44C;color:#0E1533;font-family:Fredoka;font-weight:600;font-size:17px;padding:16px 28px;border-radius:999px">Pedir para {{ proximaNoche }}</a>
+        <a href="#como" style="border:1px solid rgba(246,235,214,.28);color:#F6EBD6;font-size:15px;padding:15px 24px;border-radius:999px">Cómo funciona la entrega</a>
+      </div>
+      <div style="display:flex;gap:36px;padding-top:12px;font-size:13.5px;color:#8C96BC">
+        <div>Entregas sólo en Funes</div>
+        <div>Pedidos hasta el jueves</div>
+        <div>Cajas de 4 y 6</div>
+      </div>
+    </div>
+
+    <div style="position:relative;display:flex;justify-content:center">
+      <div style="position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle, rgba(233,180,76,.16), transparent 65%)"></div>
+      <div style="position:relative;width:100%;max-width:520px;aspect-ratio:4/5;border-radius:20px;overflow:hidden;border:1px solid rgba(246,235,214,.16);background:repeating-linear-gradient(135deg,#152052 0 12px,#111a41 12px 24px);display:flex;align-items:center;justify-content:center">
+        <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;letter-spacing:.06em;color:#8C96BC;text-align:center;line-height:1.7">cookie XL partida al medio<br />chocolate estirándose<br />1040 × 1300</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#F6EBD6;color:#4A2B1B;padding:96px 48px">
+    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:64px;align-items:center">
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#1C2E6E">La prueba</div>
+        <h2 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(36px,4.4vw,52px);line-height:1.05;color:#1C2E6E;text-wrap:balance">El quiebre sólo pasa si está tibia</h2>
+        <p style="margin:0;font-size:18px;line-height:1.6;max-width:440px;text-wrap:pretty">Una cookie de vitrina estuvo ahí desde la mañana. La nuestra sale del horno mientras armamos el reparto. Ocho segundos de video lo explican mejor que cualquier adjetivo.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;padding-top:6px;font-size:16px">
+          <div style="display:flex;gap:12px;align-items:baseline"><span style="color:#E9B44C;font-weight:700">01</span><span>Caja de cartón, nunca film: el vapor la ablanda.</span></div>
+          <div style="display:flex;gap:12px;align-items:baseline"><span style="color:#E9B44C;font-weight:700">02</span><span>Ninguna cookie viaja más de 20 minutos.</span></div>
+          <div style="display:flex;gap:12px;align-items:baseline"><span style="color:#E9B44C;font-weight:700">03</span><span>En la faja: comela ahora. Si esperás, 8 minutos a 150°.</span></div>
+        </div>
+      </div>
+      <div style="aspect-ratio:16/10;border-radius:18px;overflow:hidden;background:repeating-linear-gradient(135deg,#e6d8bd 0 12px,#f0e2c8 12px 24px);display:flex;align-items:center;justify-content:center;border:1px solid rgba(74,43,27,.18)">
+        <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;letter-spacing:.06em;color:#8a6a52;text-align:center;line-height:1.7">video vertical 8 s<br />quiebre con chocolate caliente</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="como" style="padding:100px 48px;background:#0E1533">
+    <div style="max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:52px">
+      <div style="display:flex;flex-direction:column;gap:14px;max-width:560px">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#E9B44C">Cómo funciona</div>
+        <h2 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(36px,4.4vw,52px);line-height:1.05;color:#F6EBD6">Tres pasos y una ventana</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        <div style="background:#141D45;border:1px solid rgba(246,235,214,.1);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="font-family:Fredoka;font-weight:600;font-size:15px;color:#E9B44C">Hasta el jueves</div>
+          <div style="font-family:Fredoka;font-weight:600;font-size:27px;line-height:1.15;color:#F6EBD6">Hacés el pedido</div>
+          <div style="font-size:16px;line-height:1.6;color:#C9CFE4">Por WhatsApp, elegís sabores y caja. Cerramos los pedidos el jueves para hornear contra demanda real.</div>
+        </div>
+        <div style="background:#141D45;border:1px solid rgba(246,235,214,.1);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="font-family:Fredoka;font-weight:600;font-size:15px;color:#E9B44C">20:00</div>
+          <div style="font-family:Fredoka;font-weight:600;font-size:27px;line-height:1.15;color:#F6EBD6">Horneamos tu tanda</div>
+          <div style="font-size:16px;line-height:1.6;color:#C9CFE4">Nada queda de un día para el otro. Se hornea lo que se pidió, la misma noche que se entrega.</div>
+        </div>
+        <div style="background:#141D45;border:1px solid rgba(233,180,76,.35);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:14px">
+          <div style="font-family:Fredoka;font-weight:600;font-size:15px;color:#E9B44C">20:30 a 22:00</div>
+          <div style="font-family:Fredoka;font-weight:600;font-size:27px;line-height:1.15;color:#F6EBD6">Llega tibia a tu casa</div>
+          <div style="font-size:16px;line-height:1.6;color:#C9CFE4">Viernes y sábado, dentro de Funes. Si llegó fría, te la reponemos: es el trato.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="cajas" style="padding:100px 48px;background:#0E1533;border-top:1px solid rgba(246,235,214,.1)">
+    <div style="max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:52px">
+      <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between">
+        <div style="display:flex;flex-direction:column;gap:14px;max-width:560px">
+          <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#E9B44C">Cajas</div>
+          <h2 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(36px,4.4vw,52px);line-height:1.05;color:#F6EBD6">Una para vos, seis para regalar</h2>
+        </div>
+        <div style="font-size:15px;color:#8C96BC;max-width:340px;text-wrap:pretty">Sabores fijos: chocolate belga, nutella, dulce de leche con nuez. Más la luna del mes.</div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px">
+        <div style="background:#141D45;border:1px solid rgba(246,235,214,.1);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:Fredoka;font-weight:600;font-size:24px;color:#F6EBD6">Una sola</div>
+          <div style="font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:#E9B44C">$5.500</div>
+          <div style="font-size:15.5px;line-height:1.6;color:#C9CFE4;padding-top:4px">130 g. El tamaño que el resto promete y no cumple.</div>
+        </div>
+        <div style="background:#1C2E6E;border:1px solid rgba(233,180,76,.5);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:10px;position:relative">
+          <div style="position:absolute;top:-12px;left:30px;background:#E9B44C;color:#0E1533;font-family:Fredoka;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px">La más pedida</div>
+          <div style="font-family:Fredoka;font-weight:600;font-size:24px;color:#F6EBD6">Caja de 4</div>
+          <div style="font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:#E9B44C">$20.000</div>
+          <div style="font-size:15.5px;line-height:1.6;color:#DCE2F4;padding-top:4px">Elegís los cuatro sabores. Entra la luna del mes.</div>
+        </div>
+        <div style="background:#141D45;border:1px solid rgba(246,235,214,.1);border-radius:18px;padding:34px 30px;display:flex;flex-direction:column;gap:10px">
+          <div style="font-family:Fredoka;font-weight:600;font-size:24px;color:#F6EBD6">Caja de 6 · regalo</div>
+          <div style="font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:#E9B44C">$28.500</div>
+          <div style="font-size:15.5px;line-height:1.6;color:#C9CFE4;padding-top:4px">Con faja, tarjeta escrita a mano y entrega en la dirección que digas.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="luna" style="padding:96px 48px;background:#1C2E6E">
+    <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:64px;align-items:center">
+      <div style="display:flex;flex-direction:column;gap:20px">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#E9B44C">Luna de {{ mes }}</div>
+        <h2 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(38px,4.6vw,56px);line-height:1.03;color:#F6EBD6;text-wrap:balance">{{ saborDelMes }}</h2>
+        <p style="margin:0;font-size:18px;line-height:1.6;color:#DCE2F4;max-width:440px;text-wrap:pretty">Un sabor por mes. Cuando se termina el mes, no vuelve. Hasta que se agote.</p>
+        <a href="#pedir" style="align-self:flex-start;background:#E9B44C;color:#0E1533;font-family:Fredoka;font-weight:600;font-size:16px;padding:14px 26px;border-radius:999px;margin-top:6px">Sumarla a mi caja</a>
+      </div>
+      <div style="aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:repeating-linear-gradient(135deg,#22377f 0 12px,#1e3173 12px 24px);display:flex;align-items:center;justify-content:center;border:1px solid rgba(246,235,214,.16)">
+        <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;letter-spacing:.06em;color:#9FAAD0;text-align:center;line-height:1.7">cookie del mes<br />cenital sobre fondo azul<br />1000 × 1000</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="pedir" style="padding:112px 48px;background:#0E1533;display:flex;flex-direction:column;align-items:center;gap:26px;text-align:center">
+    <svg viewBox="0 0 100 100" style="width:74px;height:74px">
+      <g mask="url(#lBite)">
+        <circle cx="50" cy="52" r="40" fill="#E9B44C"></circle>
+        <circle cx="34" cy="40" r="5.4" fill="#4A2B1B"></circle>
+        <circle cx="29" cy="65" r="4.2" fill="#4A2B1B"></circle>
+        <circle cx="48" cy="74" r="5" fill="#4A2B1B"></circle>
+        <circle cx="58" cy="57" r="4.6" fill="#4A2B1B"></circle>
+      </g>
+    </svg>
+    <h2 style="margin:0;font-family:Fredoka;font-weight:600;font-size:clamp(38px,5vw,60px);line-height:1.03;color:#F6EBD6;max-width:780px;text-wrap:balance">Los pedidos para {{ proximaNoche }} cierran el jueves a las 22</h2>
+    <p style="margin:0;font-size:18px;color:#C9CFE4;max-width:520px">Escribinos, elegís sabores y te confirmamos el horario de tu entrega.</p>
+    <a href="{{ whatsappUrl }}" style="background:#E9B44C;color:#0E1533;font-family:Fredoka;font-weight:600;font-size:19px;padding:18px 34px;border-radius:999px;margin-top:6px">Pedir por WhatsApp</a>
+    <div style="font-size:13.5px;color:#8C96BC">Entregas dentro de Funes · viernes y sábado de 20:30 a 22:00</div>
+  </div>
+
+  <div style="padding:36px 48px;background:#0B1029;border-top:1px solid rgba(246,235,214,.1);display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;font-size:13.5px;color:#8C96BC">
+    <div style="display:flex;align-items:center;gap:10px">
+      <svg viewBox="0 0 100 100" style="width:26px;height:26px"><g mask="url(#lBite)"><circle cx="50" cy="52" r="40" fill="#E9B44C"></circle><circle cx="34" cy="40" r="5.4" fill="#4A2B1B"></circle><circle cx="48" cy="74" r="5" fill="#4A2B1B"></circle></g></svg>
+      <span style="font-family:Fredoka;font-weight:600;font-size:15px;color:#F6EBD6">Moonie's Cookies</span>
+    </div>
+    <div style="display:flex;gap:26px">
+      <a href="https://instagram.com" style="color:#C9CFE4">Instagram</a>
+      <a href="{{ whatsappUrl }}" style="color:#C9CFE4">WhatsApp</a>
+      <span>Funes, Santa Fe</span>
+    </div>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;whatsapp&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;543415551234&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contacto&quot;},&quot;ventana&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Viernes y sábado · 20:30 a 22:00&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Entrega&quot;},&quot;proximaNoche&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;el viernes&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Entrega&quot;},&quot;mes&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;septiembre&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Luna del mes&quot;},&quot;saborDelMes&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Pistacho y chocolate blanco&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Luna del mes&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const p = this.props;
+    const tel = (p.whatsapp ?? "543415551234").replace(/\D/g, "");
+    const msg = encodeURIComponent("Hola Moonie's! Quiero pedir cookies para la próxima entrega.");
+    return {
+      ventana: p.ventana ?? "Viernes y sábado · 20:30 a 22:00",
+      proximaNoche: p.proximaNoche ?? "el viernes",
+      mes: p.mes ?? "septiembre",
+      saborDelMes: p.saborDelMes ?? "Pistacho y chocolate blanco",
+      whatsappUrl: "https://wa.me/" + tel + "?text=" + msg
+    };
+  }
+}
+</script>
+</body>
+</html>
